@@ -45,6 +45,11 @@ Empty ones show "coming soon".
 Search the pages for `PLACEHOLDER`. Each one marks something not decided or not supplied yet.
 The place for a mailing list form is marked `SIGN-UP FORM GOES HERE` in `index.html`.
 
+## Visitor numbers
+
+The site counts visits with Cloudflare Web Analytics, which sets no cookies. See the numbers in the Cloudflare dashboard under
+Web Analytics. The code is at the bottom of every page, and `privacy.html` describes it, so change both together.
+
 ## Change the menu or footer
 
 Every page carries its own copy, so make the same change in each `.html` file.
