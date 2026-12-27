@@ -2,7 +2,7 @@
    Put the full address between the quotes, for example 'https://www.youtube.com/@yourname'.
    Leave it empty and the site shows "coming soon" instead of a link. */
 var SOCIAL_LINKS = {
-  'YouTube': '',
+  'YouTube': 'https://www.youtube.com/@LineandColumnGame',
   'X': '',
   'Reddit': '',
   'Discord': '',
