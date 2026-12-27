@@ -8,7 +8,8 @@ https://lineandcolumngame.com/
 
 © 2026 David Nathaniel Biser. All rights reserved.
 
-The text, images and video on this site may not be reused without permission. To ask, write to lineandcolumn@gmail.com.
+The text, images and video on this site may not be reused without permission, with one exception:
+YouTubers and streamers can use the pictures and videos in their videos and streams. For anything else, write to lineandcolumn@gmail.com.
 
 ## Add a picture to the gallery
 
