@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line & Column — In Development</title>
+  <meta name="description" content="An in-development Napoleonic tactics, siege, and naval strategy game spanning field battles, star forts, and wind-driven fleets.">
+  <style>
+    :root {
+      --bg: #181c1a;
+      --panel: #222724;
+      --ink: #eceee8;
+      --muted: #aeb5ab;
+      --accent: #e8cf7a;
+      --rule: #343b36;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      background: var(--panel);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 32px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.1;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+    ul {
+      margin: 0 0 24px;
+      padding-left: 20px;
+      color: var(--ink);
+    }
+    li { margin-bottom: 6px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: #181c1a;
+    }
+    a.btn.secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--rule);
+    }
+    footer {
+      border-top: 1px solid var(--rule);
+      padding-top: 16px;
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">In Development</div>
+    <h1>Line & Column</h1>
+    <p>
+      A Napoleonic strategy and tactics game covering field battles, river crossings,
+      city assaults, star-fort sieges, and wind-driven naval warfare.
+    </p>
+    <ul>
+      <li>Tactical formations, artillery, cavalry, and weather/visibility</li>
+      <li>Campaign logistics, trade, and multi-theatre engagements</li>
+      <li>Full site, trailers, and Steam links coming soon</li>
+    </ul>
+    <div class="links">
+      <!-- Replace # with your real URLs once ready -->
+      <a class="btn" href="#contact">Updates Coming Soon</a>
+      <a class="btn secondary" href="mailto:contact@yourdomain.com">Contact</a>
+    </div>
+    <footer id="contact">
+      <span>Copyright © 2026 Nathan. All rights reserved.</span>
+      <span>Domain & site placeholder</span>
+    </footer>
+  </main>
+</body>
+</html>
