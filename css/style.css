@@ -136,6 +136,8 @@ figcaption { margin-top: 8px; font-size: 15px; color: var(--muted); }
 .shots img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--rule); border-radius: 4px; margin-bottom: 6px; }
 .post + .post { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--rule); }
 .post h2 { margin: 2px 0 14px; }
+.post figure { margin-top: 20px; }
+.post figure img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 4px; }
 time { color: var(--accent); font-size: 15px; }
 
 /* footer */
