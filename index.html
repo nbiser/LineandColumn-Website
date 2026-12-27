@@ -19,16 +19,17 @@
       margin: 0;
       min-height: 100vh;
       display: grid;
-      place-items: center;
-      padding: 24px;
+      align-items: center;
+      justify-items: start;
+      padding: 24px clamp(16px, 6vw, 96px) 84px;
       background: var(--bg);
       color: var(--ink);
       font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
     }
     main {
       width: 100%;
-      max-width: 680px;
-      background: var(--panel);
+      max-width: 560px;
+      background: #222724e0;
       border: 1px solid var(--rule);
       border-radius: 6px;
       padding: 32px;
@@ -87,9 +88,28 @@
       justify-content: space-between;
       gap: 8px;
     }
+    /* the battle videos behind the page */
+    .battle { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .battle img, .battle video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .battle video { opacity: 0; transition: opacity 1.6s; }
+    .battle video.on { opacity: 1; }
+    .battle::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #11130fb0 0, #11130f55 50%, #11130f20); }
+    #pause {
+      position: fixed; right: 16px; bottom: 16px; min-height: 44px; padding: 0 14px;
+      border: 1px solid var(--rule); border-radius: 4px; background: #222724e0; color: var(--ink);
+      font: inherit; font-size: 14px; cursor: pointer;
+    }
+    /* on a phone the battle shows above the panel */
+    @media (max-width: 700px) {
+      body { align-items: end; padding: 40vh 16px 16px; padding-top: 40svh; }
+      #pause { top: 16px; bottom: auto; }
+    }
   </style>
 </head>
 <body>
+  <div class="battle" id="battle" aria-hidden="true">
+    <picture><source media="(max-width:700px)" srcset="video/field-phone.jpg"><img src="video/field-wide.jpg" alt=""></picture>
+  </div>
   <main>
     <div class="tag">In Development</div>
     <h1>Line & Column</h1>
@@ -112,5 +132,34 @@
       <span>Domain & site placeholder</span>
     </footer>
   </main>
+  <button id="pause" type="button">Pause video</button>
+<script>
+/* Fades between the clips in turn. Each one loads only when it is nearly needed. */
+(function(){
+  var hero=document.getElementById('battle'),button=document.getElementById('pause');
+  var clips=['field','desert','snow'],FADE=1.6;
+  var shape=matchMedia('(max-width:700px)').matches?'phone':'wide';
+  var players=[],now=-1,stopped=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function player(i){
+    if(players[i])return players[i];
+    var v=document.createElement('video');
+    v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.setAttribute('aria-hidden','true');v.preload='auto';v.poster='video/'+clips[i]+'-'+shape+'.jpg';
+    [['webm','video/webm; codecs="av01.0.08M.08"'],['mp4','video/mp4']].forEach(function(t){var s=document.createElement('source');s.src='video/'+clips[i]+'-'+shape+'.'+t[0];s.type=t[1];v.appendChild(s)});
+    v.addEventListener('timeupdate',function(){
+      if(i!==now||!v.duration)return;
+      if(v.currentTime>5)player((i+1)%clips.length);
+      if(v.duration-v.currentTime<FADE)show((i+1)%clips.length);
+    });
+    hero.appendChild(v);return players[i]=v;
+  }
+  function show(i){
+    var v=player(i),old=players[now];now=i;v.currentTime=0;
+    v.play().then(function(){v.classList.add('on');if(old&&old!==v)old.classList.remove('on')}).catch(function(){}); // if the phone will not play it, the picture stays
+  }
+  function label(){button.textContent=stopped?'Play video':'Pause video'}
+  button.onclick=function(){stopped=!stopped;label();if(now<0)show(0);else if(stopped)players[now].pause();else players[now].play()};
+  label();if(!stopped)show(0);
+})();
+</script>
 </body>
 </html>
