@@ -2,7 +2,7 @@
 
 The public website for Line & Column, a Napoleonic strategy and tactics game in development.
 It is plain HTML, CSS and JavaScript with no build step. GitHub Pages publishes the `main` branch at
-https://nbiser.github.io/LineandColumn-Website/
+https://lineandcolumngame.com/
 
 ## Copyright
 
@@ -12,18 +12,23 @@ The text, images and video on this site may not be reused without permission. To
 
 ## Add a picture to the gallery
 
-1. Put the picture in the `images/` folder. A JPG about 1920 pixels wide and under 300 KB is ideal.
-2. Open `js/gallery-list.js`, copy one entry, and change its three lines:
+1. Put the picture in the `gallery/` folder. A JPG 1920 pixels wide and under 350 KB is ideal.
+   If you have a copy about 800 pixels wide, put it in `gallery/small/`.
+2. Open `js/gallery-list.js`, copy one entry, and change its lines:
 
    ```js
    {
-     file: 'images/my-picture.jpg',
+     file: 'gallery/my-picture.jpg',
+     small: 'gallery/small/my-picture.jpg',
      alt: 'What the picture shows, for people who cannot see it.',
      caption: 'The words under the picture.'
    },
    ```
 
+   You can leave out the `small` line. The page then shows the full picture in the grid.
+
 The order of the list is the order on the page. The grid and the full-screen viewer update themselves.
+`gallery/pictures.json` is only a record of the first 22 pictures. The site does not read it.
 
 ## Add a development log post
 
@@ -52,14 +57,13 @@ Run this in the folder, then open http://localhost:8000
 python3 -m http.server
 ```
 
-## Move to your own domain
+## The address
 
-Replace `https://nbiser.github.io/LineandColumn-Website/` with the new address, everywhere it appears:
+The site's address is `https://lineandcolumngame.com/`. The `CNAME` file tells GitHub Pages to use it. If the address ever changes, replace it in:
 
+- `CNAME`, `robots.txt` and `sitemap.xml`
 - every page except `404.html`: the canonical address, `og:url` and `og:image`
 - `index.html`: also the two addresses in the VideoGame data
-- `sitemap.xml`: every address
 - `README.md`
 
-Links between pages are relative and need no change. Then add a `robots.txt` containing
-`Sitemap: https://your-domain/sitemap.xml`, and add the new address to Google Search Console.
+Links between pages are relative and need no change.

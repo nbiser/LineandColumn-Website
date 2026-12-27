@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lineandcolumngame.com/sitemap.xml

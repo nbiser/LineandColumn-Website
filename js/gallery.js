@@ -9,7 +9,7 @@
     img.loading = 'lazy';
     img.decoding = 'async';
     img.alt = entry.alt;
-    img.src = entry.file;
+    img.src = entry.small || entry.file;
     button.type = 'button';
     button.setAttribute('aria-haspopup', 'dialog');
     button.onclick = function () { show(i); viewer.showModal(); };

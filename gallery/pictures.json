@@ -1,0 +1,156 @@
+[
+ {
+  "file": "gallery/ship-explodes.jpg",
+  "small": "gallery/small/ship-explodes.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The French flagship Océan blows up in the middle of a fleet action."
+ },
+ {
+  "file": "gallery/ship-explodes-debris.jpg",
+  "small": "gallery/small/ship-explodes-debris.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Burning wreckage rains down after HMS Bellerophon's magazine goes up."
+ },
+ {
+  "file": "gallery/fleet-action.jpg",
+  "small": "gallery/small/fleet-action.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Two fleets trade broadsides off a wooded island."
+ },
+ {
+  "file": "gallery/fort-kervran-from-the-sea.jpg",
+  "small": "gallery/small/fort-kervran-from-the-sea.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "A British squadron takes on Fort Kervran and its shore batteries."
+ },
+ {
+  "file": "gallery/fort-magazine-explodes.jpg",
+  "small": "gallery/small/fort-magazine-explodes.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The powder magazine goes up inside a star fort as the French storm the parade ground."
+ },
+ {
+  "file": "gallery/star-fort-siege.jpg",
+  "small": "gallery/small/star-fort-siege.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "A siege from above: trenches, batteries, and a breach in the bastion."
+ },
+ {
+  "file": "gallery/vienna-arsenal-explodes.jpg",
+  "small": "gallery/small/vienna-arsenal-explodes.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The magazines of the Imperial arsenal blow up in Vienna."
+ },
+ {
+  "file": "gallery/vienna.jpg",
+  "small": "gallery/small/vienna.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The battle for Vienna, with the old city ringed by its green glacis."
+ },
+ {
+  "file": "gallery/paris.jpg",
+  "small": "gallery/small/paris.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The Coalition attacks Paris from the south, with the Seine at the defenders' backs."
+ },
+ {
+  "file": "gallery/paris-pantheon.jpg",
+  "small": "gallery/small/paris-pantheon.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Fighting for the Place du Panthéon."
+ },
+ {
+  "file": "gallery/moscow-in-the-snow.jpg",
+  "small": "gallery/small/moscow-in-the-snow.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Moscow in the snow. Every column leaves its tracks."
+ },
+ {
+  "file": "gallery/moscow-serpukhov-square.jpg",
+  "small": "gallery/small/moscow-serpukhov-square.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The French break into the streets round Serpukhov Square."
+ },
+ {
+  "file": "gallery/lisbon.jpg",
+  "small": "gallery/small/lisbon.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Lisbon, defended street by street down to the harbour."
+ },
+ {
+  "file": "gallery/corsair-port.jpg",
+  "small": "gallery/small/corsair-port.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "A walled desert port, with its bazaar, mosque and harbour."
+ },
+ {
+  "file": "gallery/corsair-port-mosque-square.jpg",
+  "small": "gallery/small/corsair-port-mosque-square.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Lines form up in Mosque Square."
+ },
+ {
+  "file": "gallery/tactical-map.jpg",
+  "small": "gallery/small/tactical-map.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The Tactical Map: a town, villages, rivers and two camps on one huge field."
+ },
+ {
+  "file": "gallery/tactical-map-village.jpg",
+  "small": "gallery/small/tactical-map-village.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Squares hold the village of Nesselbach on the Tactical Map."
+ },
+ {
+  "file": "gallery/beach-landing.jpg",
+  "small": "gallery/small/beach-landing.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Troops row ashore under the guns of their own fleet."
+ },
+ {
+  "file": "gallery/map-builder-river.jpg",
+  "small": "gallery/small/map-builder-river.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The map builder, with a river crossing ready to fight on."
+ },
+ {
+  "file": "gallery/map-builder-naval.jpg",
+  "small": "gallery/small/map-builder-naval.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Naval maps can be drawn in the map builder too."
+ },
+ {
+  "file": "gallery/campaign-map.jpg",
+  "small": "gallery/small/campaign-map.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "The campaign: all of Europe on the first of June, 1812."
+ },
+ {
+  "file": "gallery/campaign-map-close.jpg",
+  "small": "gallery/small/campaign-map-close.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Central Europe on the campaign map."
+ }
+]
