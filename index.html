@@ -3,163 +3,168 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Line & Column — In Development</title>
-  <meta name="description" content="An in-development Napoleonic tactics, siege, and naval strategy game spanning field battles, star forts, and wind-driven fleets.">
-  <style>
-    :root {
-      --bg: #181c1a;
-      --panel: #222724;
-      --ink: #eceee8;
-      --muted: #aeb5ab;
-      --accent: #e8cf7a;
-      --rule: #343b36;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      align-items: center;
-      justify-items: start;
-      padding: 24px clamp(16px, 6vw, 96px) 84px;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-    }
-    main {
-      width: 100%;
-      max-width: 560px;
-      background: #222724e0;
-      border: 1px solid var(--rule);
-      border-radius: 6px;
-      padding: 32px;
-    }
-    .tag {
-      display: inline-block;
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(28px, 5vw, 40px);
-      line-height: 1.1;
-      font-weight: 600;
-    }
-    p {
-      margin: 0 0 16px;
-      color: var(--muted);
-    }
-    ul {
-      margin: 0 0 24px;
-      padding-left: 20px;
-      color: var(--ink);
-    }
-    li { margin-bottom: 6px; }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-    a.btn {
-      display: inline-block;
-      padding: 10px 16px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: 600;
-      background: var(--accent);
-      color: #181c1a;
-    }
-    a.btn.secondary {
-      background: transparent;
-      color: var(--ink);
-      border: 1px solid var(--rule);
-    }
-    footer {
-      border-top: 1px solid var(--rule);
-      padding-top: 16px;
-      font-size: 14px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-    }
-    /* the battle videos behind the page */
-    .battle { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
-    .battle img, .battle video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .battle video { opacity: 0; transition: opacity 1.6s; }
-    .battle video.on { opacity: 1; }
-    .battle::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #11130fb0 0, #11130f55 50%, #11130f20); }
-    #pause {
-      position: fixed; right: 16px; bottom: 16px; min-height: 44px; padding: 0 14px;
-      border: 1px solid var(--rule); border-radius: 4px; background: #222724e0; color: var(--ink);
-      font: inherit; font-size: 14px; cursor: pointer;
-    }
-    /* on a phone the battle shows above the panel */
-    @media (max-width: 700px) {
-      body { align-items: end; padding: 40vh 16px 16px; padding-top: 40svh; }
-      #pause { top: 16px; bottom: auto; }
-    }
-  </style>
+  <title>Line &amp; Column | Napoleonic wargame in development</title>
+  <meta name="description" content="A Napoleonic wargame in development. Command line, column and square in real-time battles, storm star forts, fight at sea and campaign across Europe in 1812.">
+  <link rel="canonical" href="https://nbiser.github.io/LineandColumn-Website/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Line &amp; Column">
+  <meta property="og:title" content="Line &amp; Column | Napoleonic wargame in development">
+  <meta property="og:description" content="A Napoleonic wargame in development. Command line, column and square in real-time battles, storm star forts, fight at sea and campaign across Europe in 1812.">
+  <meta property="og:url" content="https://nbiser.github.io/LineandColumn-Website/">
+  <meta property="og:image" content="https://nbiser.github.io/LineandColumn-Website/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Top-down view of French, British and Dutch troops fighting around a château and a farmhouse.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#181c1a">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Line & Column",
+  "url": "https://nbiser.github.io/LineandColumn-Website/",
+  "image": "https://nbiser.github.io/LineandColumn-Website/images/share.jpg",
+  "description": "Line & Column is a top-down Napoleonic strategy and tactics game. Command real-time battles in which every dot is a moving soldier, storm star forts and cities, fight fleets under sail, and wage a turn-based campaign across the Europe of 1812.",
+  "genre": [
+    "Strategy",
+    "Tactics",
+    "Wargame"
+  ],
+  "creativeWorkStatus": "In development",
+  "author": {
+    "@type": "Person",
+    "name": "David Nathaniel Biser"
+  },
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "David Nathaniel Biser"
+  },
+  "copyrightYear": 2026
+}
+  </script>
 </head>
 <body>
-  <div class="battle" id="battle" aria-hidden="true">
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="battle" id="battle" data-start="field" aria-hidden="true">
     <picture><source media="(max-width:700px)" srcset="video/field-phone.jpg"><img src="video/field-wide.jpg" alt=""></picture>
   </div>
-  <main>
-    <div class="tag">In Development</div>
-    <h1>Line & Column</h1>
-    <p>
-      A Napoleonic strategy and tactics game covering field battles, river crossings,
-      city assaults, star-fort sieges, and wind-driven naval warfare.
-    </p>
-    <ul>
-      <li>Tactical formations, artillery, cavalry, and weather/visibility</li>
-      <li>Campaign logistics, trade, and multi-theatre engagements</li>
-      <li>Full site, trailers, and Steam links coming soon</li>
-    </ul>
-    <div class="links">
-      <!-- Replace # with your real URLs once ready -->
-      <a class="btn" href="#contact">Updates Coming Soon</a>
-      <a class="btn secondary" href="mailto:contact@yourdomain.com">Contact</a>
-    </div>
-    <footer id="contact">
-      <span>Copyright © 2026 Nathan. All rights reserved.</span>
-      <span>Domain & site placeholder</span>
-    </footer>
+  <header class="top">
+    <a class="brand" href="./">Line &amp; Column</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="battles.html">Battles</a></li>
+        <li><a href="campaign.html">Campaign</a></li>
+        <li><a href="naval.html">Naval</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="qa.html">Q&amp;A</a></li>
+        <li><a href="devlog.html">Development log</a></li>
+        <li><a href="press.html">Press kit</a></li>
+      </ul>
+    </nav>
+    <button id="pause" type="button" hidden><span class="state">Pause</span><span class="word"> video</span></button>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="panel hero">
+      <p class="tag">Line &amp; Column · In development</p>
+      <h1>A Napoleonic wargame where every dot is a soldier</h1>
+      <p class="lead">Form line, column or square. Pick your ground, mind the wind, and break the other army before yours breaks.</p>
+      <p>Real-time battles, sieges and war at sea, with a turn-based campaign across the Europe of 1812.</p>
+      <div class="links">
+        <a class="btn" href="#playtest">Join the playtest list</a>
+        <a class="btn secondary" href="battles.html">See the battles</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Three formations, and seldom time to change your mind</h2>
+      <p>The game is named for the choice every battalion commander had to make. You make it for a whole army.</p>
+      <div class="trio">
+        <div>
+          <img src="images/line.jpg" alt="A red line and a blue line of infantry, three ranks deep, exchanging musket fire." width="600" height="400" loading="lazy">
+          <h3>Line</h3>
+          <p>Three ranks, every musket in play.</p>
+        </div>
+        <div>
+          <img src="images/column.jpg" alt="Two battalions formed in deep, narrow blocks beside a desert road." width="360" height="240" loading="lazy">
+          <h3>Column</h3>
+          <p>Deep, narrow and quick to where it is needed.</p>
+        </div>
+        <div>
+          <img src="images/square.jpg" alt="A battalion in a hollow square on snowy ground as cavalry pass close by." width="360" height="240" loading="lazy">
+          <h3>Square</h3>
+          <p>Bayonets on every side when the cavalry come.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>What you command</h2>
+      <div class="rows">
+        <div>
+          <h3><a href="battles.html">Battles and sieges</a></h3>
+          <p>Lead infantry, cavalry and guns over ridges, rivers and deserts, then breach the walls of a star fort or fight through the streets of Paris, Vienna or Moscow.</p>
+        </div>
+        <div>
+          <h3><a href="battles.html#weather">Smoke, fire and weather</a></h3>
+          <p>Musket smoke drifts on the wind, blocks sight and spoils aim. Farms and woods catch fire. Rain, snow and sandstorms trouble both sides.</p>
+        </div>
+        <div>
+          <h3><a href="campaign.html">The 1812 campaign</a></h3>
+          <p>Take turns on a map of Europe. Start from the real armies, wars and alliances of June 1812, or set 29 independent nations loose in Sandbox.</p>
+        </div>
+        <div>
+          <h3><a href="naval.html">War under sail</a></h3>
+          <p>Fight fleet actions, squadron battles and frigate duels with the wind as friend or enemy. Row troops ashore under the guns of your own ships.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>From the field</h2>
+      <div class="trio">
+        <figure>
+          <a href="gallery.html"><img src="video/field-wide.jpg" alt="French lines attack a château and a farmhouse held by British and Dutch squares." width="1920" height="1080" loading="lazy"></a>
+          <figcaption>The château and the farmhouse under attack.</figcaption>
+        </figure>
+        <figure>
+          <a href="gallery.html"><img src="video/desert-wide.jpg" alt="Infantry lines exchange fire in blowing sand beside two pyramids." width="1920" height="1080" loading="lazy"></a>
+          <figcaption>Volleys beside the pyramids.</figcaption>
+        </figure>
+        <figure>
+          <a href="gallery.html"><img src="video/snow-wide.jpg" alt="Dark tracks cross a snowy battlefield where cavalry and infantry are fighting." width="1920" height="1080" loading="lazy"></a>
+          <figcaption>A winter battle, written in the snow.</figcaption>
+        </figure>
+      </div>
+      <div class="links"><a class="btn secondary" href="gallery.html">Open the gallery</a></div>
+    </section>
+
+    <section class="panel" id="playtest">
+      <h2>Join the playtest list</h2>
+      <p>There is nothing to download yet. Send an email with the subject “Playtest list” and I will write to you when there is a battle to test.</p>
+      <!-- SIGN-UP FORM GOES HERE. When a mailing list service is chosen, replace the button and
+           the line under it with its form, and update privacy.html to describe the list. -->
+      <div class="links"><a class="btn" href="mailto:lineandcolumn@gmail.com?subject=Playtest%20list">Email to join the list</a></div>
+      <p style="margin-top:16px">Button not working? Write to <a href="mailto:lineandcolumn@gmail.com">lineandcolumn@gmail.com</a>.</p>
+    </section>
   </main>
-  <button id="pause" type="button">Pause video</button>
-<script>
-/* Fades between the clips in turn. Each one loads only when it is nearly needed. */
-(function(){
-  var hero=document.getElementById('battle'),button=document.getElementById('pause');
-  var clips=['field','desert','snow'],FADE=1.6;
-  var shape=matchMedia('(max-width:700px)').matches?'phone':'wide';
-  var players=[],now=-1,stopped=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function player(i){
-    if(players[i])return players[i];
-    var v=document.createElement('video');
-    v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.setAttribute('aria-hidden','true');v.preload='auto';v.poster='video/'+clips[i]+'-'+shape+'.jpg';
-    [['webm','video/webm; codecs="av01.0.08M.08"'],['mp4','video/mp4']].forEach(function(t){var s=document.createElement('source');s.src='video/'+clips[i]+'-'+shape+'.'+t[0];s.type=t[1];v.appendChild(s)});
-    v.addEventListener('timeupdate',function(){
-      if(i!==now||!v.duration)return;
-      if(v.currentTime>5)player((i+1)%clips.length);
-      if(v.duration-v.currentTime<FADE)show((i+1)%clips.length);
-    });
-    hero.appendChild(v);return players[i]=v;
-  }
-  function show(i){
-    var v=player(i),old=players[now];now=i;v.currentTime=0;
-    v.play().then(function(){v.classList.add('on');if(old&&old!==v)old.classList.remove('on')}).catch(function(){}); // if the phone will not play it, the picture stays
-  }
-  function label(){button.textContent=stopped?'Play video':'Pause video'}
-  button.onclick=function(){stopped=!stopped;label();if(now<0)show(0);else if(stopped)players[now].pause();else players[now].play()};
-  label();if(!stopped)show(0);
-})();
-</script>
+
+  <footer class="foot">
+    <!-- The social list is filled in from js/social-links.js -->
+    <ul class="social" aria-label="Social media"><li>Social media: coming soon</li></ul>
+    <ul>
+      <li><a href="./#playtest">Join the playtest list</a></li>
+      <li><a href="mailto:lineandcolumn@gmail.com">lineandcolumn@gmail.com</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>© 2026 David Nathaniel Biser. All rights reserved.</p>
+  </footer>
+<script src="js/social-links.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>

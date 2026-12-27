@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Napoleonic battles, sieges and weather | Line &amp; Column</title>
+  <meta name="description" content="Real-time Napoleonic battles with infantry in line, column and square, cavalry, musket and cannon, star fort sieges, and smoke and weather that change the fight.">
+  <link rel="canonical" href="https://nbiser.github.io/LineandColumn-Website/battles.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Line &amp; Column">
+  <meta property="og:title" content="Napoleonic battles, sieges and weather | Line &amp; Column">
+  <meta property="og:description" content="Real-time Napoleonic battles with infantry in line, column and square, cavalry, musket and cannon, star fort sieges, and smoke and weather that change the fight.">
+  <meta property="og:url" content="https://nbiser.github.io/LineandColumn-Website/battles.html">
+  <meta property="og:image" content="https://nbiser.github.io/LineandColumn-Website/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Top-down view of French, British and Dutch troops fighting around a château and a farmhouse.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#181c1a">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="battle" id="battle" data-start="field" aria-hidden="true">
+    <picture><source media="(max-width:700px)" srcset="video/field-phone.jpg"><img src="video/field-wide.jpg" alt=""></picture>
+  </div>
+  <header class="top">
+    <a class="brand" href="./">Line &amp; Column</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="battles.html" aria-current="page">Battles</a></li>
+        <li><a href="campaign.html">Campaign</a></li>
+        <li><a href="naval.html">Naval</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="qa.html">Q&amp;A</a></li>
+        <li><a href="devlog.html">Development log</a></li>
+        <li><a href="press.html">Press kit</a></li>
+      </ul>
+    </nav>
+    <button id="pause" type="button" hidden><span class="state">Pause</span><span class="word"> video</span></button>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="panel intro">
+      <h1>Napoleonic battles in real time, from open field to star fort</h1>
+      <p class="lead">You see the whole field from above. Every dot on it is a moving soldier, and every one you lose is one fewer to hold the line.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Line, column and square</h2>
+      <p>Infantry fight in the three formations of the age. Each was an answer to a problem, and each left a battalion open to something else.</p>
+      <div class="trio">
+        <div>
+          <img src="images/line.jpg" alt="A red line and a blue line of infantry, three ranks deep, exchanging musket fire." width="600" height="400" loading="lazy">
+          <h3>Line</h3>
+          <p>The firing formation. A thin front puts the most muskets to work, but a thin line is hard to move and easy to ride down.</p>
+        </div>
+        <div>
+          <img src="images/column.jpg" alt="Two battalions formed in deep, narrow blocks beside a desert road." width="360" height="240" loading="lazy">
+          <h3>Column</h3>
+          <p>The moving formation. A narrow front gets men across the field and into the assault, with few muskets able to fire and round shot ploughing deep.</p>
+        </div>
+        <div>
+          <img src="images/square.jpg" alt="A battalion in a hollow square on snowy ground as cavalry pass close by." width="360" height="240" loading="lazy">
+          <h3>Square</h3>
+          <p>The answer to cavalry: no flank and no rear. It is also slow, short of firepower, and everything a gunner could ask for.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Your troops</h2>
+      <dl class="rows">
+        <div><dt>Infantry</dt><dd>Line infantry, light troops, riflemen, grenadiers, guards and militia.</dd></div>
+        <div><dt>Cavalry</dt><dd>Heavy cavalry, light cavalry and lancers.</dd></div>
+        <div><dt>Artillery</dt><dd>Foot and horse artillery, with round shot, shell and canister.</dd></div>
+        <div><dt>Raise an army</dt><dd>Spend your gold on the troops you want. The computer does the same, and you find out on the field who spent it better.</dd></div>
+      </dl>
+    </section>
+
+    <section class="panel split">
+      <div>
+        <h2>Musket and cannon leave their mark</h2>
+        <p>Every volley makes smoke. It drifts on the wind, and it really does block sight and spoil aim, so the side that fires first may not see what comes next.</p>
+        <p>Farms and woods catch fire. The fallen, the footprints and the scars of cannonballs stay on the ground. By evening you can read the whole battle in the mud.</p>
+      </div>
+      <figure>
+        <img src="images/farmhouse.jpg" alt="French lines fire on a walled farmhouse held by a British square, with smoke along the front and cannonball scars around the walls." width="600" height="400" loading="lazy">
+        <figcaption>A farmhouse under musket and cannon fire.</figcaption>
+      </figure>
+    </section>
+
+    <section class="panel split" id="weather">
+      <figure>
+        <img src="images/tracks.jpg" alt="An infantry column in snow, with the dark trampled track behind it and fallen soldiers across its path." width="600" height="400" loading="lazy">
+        <figcaption>Fresh snow shows where every column has marched.</figcaption>
+      </figure>
+      <div>
+        <h2>Weather takes no side</h2>
+        <p>Rain, snow and sandstorms change how fast troops move, how far they shoot and how much you can see. Both armies suffer the same sky. The better general uses it.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Choose your ground</h2>
+      <p>Waterloo-style battles start on a ridge inspired by the real one. Beyond it lie river crossings, open plains, mountain passes, marshes, deserts, the pyramids and the Nile.</p>
+      <p>Need more room to manoeuvre? One Tactical Map is about six times the size of a normal field.</p>
+    </section>
+
+    <section class="panel" id="sieges">
+      <h2>City and star fort sieges</h2>
+      <p>Fight for Paris, Vienna, Moscow and Lisbon, for a port, for North African cities and for star forts. There are streets to clear, squares to hold and walls to breach. Open the wall, then get men through the gap.</p>
+      <!-- PLACEHOLDER: siege picture -->
+      <p style="margin-top:18px"><span class="tba">Siege pictures: to be added.</span></p>
+    </section>
+
+    <section class="panel">
+      <h2>Before and after the battle</h2>
+      <dl class="rows">
+        <div><dt>Map builder</dt><dd>Draw your own land and naval maps, then fight on them.</dd></div>
+        <div><dt>Battle report</dt><dd>When the smoke clears, a report tells the story of the battle and shows how every unit did.</dd></div>
+        <div><dt>Encyclopedia</dt><dd>Look up commanders, nations and units inside the game.</dd></div>
+        <div><dt>Watch a battle</dt><dd>Not in the mood to command? Sit back and watch the armies fight.</dd></div>
+      </dl>
+    </section>
+
+    <section class="panel">
+      <div class="aside">
+        <h3>A side note: Revenant</h3>
+        <p>A separate mode swaps history for a nightmare: your army against a horde of the dead. It stays apart from the battles and the campaign.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Want to command this?</h2>
+      <p>The game is still in development. Ask to join the playtest list and you will hear when there is something to test.</p>
+      <div class="links"><a class="btn" href="./#playtest">Join the playtest list</a></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <!-- The social list is filled in from js/social-links.js -->
+    <ul class="social" aria-label="Social media"><li>Social media: coming soon</li></ul>
+    <ul>
+      <li><a href="./#playtest">Join the playtest list</a></li>
+      <li><a href="mailto:lineandcolumn@gmail.com">lineandcolumn@gmail.com</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>© 2026 David Nathaniel Biser. All rights reserved.</p>
+  </footer>
+<script src="js/social-links.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

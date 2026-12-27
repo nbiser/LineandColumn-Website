@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* This page can appear at any address, however deep, so work out where the site starts.
+       On github.io it sits in a subfolder; on its own domain it starts at "/". */
+    document.write('<base href="' + (/\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/') + '">');
+  </script>
+  <meta name="robots" content="noindex">
+  <title>Page not found | Line &amp; Column</title>
+  <meta name="description" content="There is no page at this address.">
+  <meta name="theme-color" content="#181c1a">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip" href="#main" onclick="document.getElementById(&quot;main&quot;).focus(); return false">Skip to the page</a>
+  <div class="battle" id="battle" data-start="snow" aria-hidden="true">
+    <picture><source media="(max-width:700px)" srcset="video/snow-phone.jpg"><img src="video/snow-wide.jpg" alt=""></picture>
+  </div>
+  <header class="top">
+    <a class="brand" href="./">Line &amp; Column</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="battles.html">Battles</a></li>
+        <li><a href="campaign.html">Campaign</a></li>
+        <li><a href="naval.html">Naval</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="qa.html">Q&amp;A</a></li>
+        <li><a href="devlog.html">Development log</a></li>
+        <li><a href="press.html">Press kit</a></li>
+      </ul>
+    </nav>
+    <button id="pause" type="button" hidden><span class="state">Pause</span><span class="word"> video</span></button>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="panel intro">
+      <p class="tag">Error 404</p>
+      <h1>This column has marched off the map</h1>
+      <p class="lead">There is no page at this address. It may have moved, or the link may have a mistake in it.</p>
+      <div class="links">
+        <a class="btn" href="./">Back to the home page</a>
+        <a class="btn secondary" href="gallery.html">See the gallery</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <!-- The social list is filled in from js/social-links.js -->
+    <ul class="social" aria-label="Social media"><li>Social media: coming soon</li></ul>
+    <ul>
+      <li><a href="./#playtest">Join the playtest list</a></li>
+      <li><a href="mailto:lineandcolumn@gmail.com">lineandcolumn@gmail.com</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>© 2026 David Nathaniel Biser. All rights reserved.</p>
+  </footer>
+<script src="js/social-links.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

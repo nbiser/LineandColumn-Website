@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Development log | Line &amp; Column</title>
+  <meta name="description" content="News from the making of Line &amp; Column, a Napoleonic tactics game in development.">
+  <link rel="canonical" href="https://nbiser.github.io/LineandColumn-Website/devlog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Line &amp; Column">
+  <meta property="og:title" content="Development log | Line &amp; Column">
+  <meta property="og:description" content="News from the making of Line &amp; Column, a Napoleonic tactics game in development.">
+  <meta property="og:url" content="https://nbiser.github.io/LineandColumn-Website/devlog.html">
+  <meta property="og:image" content="https://nbiser.github.io/LineandColumn-Website/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Top-down view of French, British and Dutch troops fighting around a château and a farmhouse.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#181c1a">
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="battle" id="battle" data-start="snow" aria-hidden="true">
+    <picture><source media="(max-width:700px)" srcset="video/snow-phone.jpg"><img src="video/snow-wide.jpg" alt=""></picture>
+  </div>
+  <header class="top">
+    <a class="brand" href="./">Line &amp; Column</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="battles.html">Battles</a></li>
+        <li><a href="campaign.html">Campaign</a></li>
+        <li><a href="naval.html">Naval</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="qa.html">Q&amp;A</a></li>
+        <li><a href="devlog.html" aria-current="page">Development log</a></li>
+        <li><a href="press.html">Press kit</a></li>
+      </ul>
+    </nav>
+    <button id="pause" type="button" hidden><span class="state">Pause</span><span class="word"> video</span></button>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="panel intro">
+      <h1>Development log</h1>
+      <p class="lead">News from the making of Line &amp; Column, newest first.</p>
+    </section>
+
+    <section class="panel" aria-label="Posts">
+      <!-- TO ADD A POST: copy everything between START POST and END POST, paste it directly
+           below this note so the newest is first, then change the id, the date (twice),
+           the heading and the words. The id must be different for every post. -->
+
+      <!-- START POST -->
+      <article class="post" id="2026-12-27">
+        <time datetime="2026-12-27">27 December 2026</time>
+        <h2>The website takes the field</h2>
+        <p>Line &amp; Column now has a proper website. There are pages on the <a href="battles.html">battles</a>, the <a href="campaign.html">1812 campaign</a> and the <a href="naval.html">war at sea</a>, a <a href="gallery.html">gallery</a>, and a <a href="qa.html">Q&amp;A</a> for the obvious questions.</p>
+        <p>The game itself is still in development, and there is no public version yet. If you want to hear when there is something to test, <a href="./#playtest">join the playtest list</a>. News will be posted here.</p>
+      </article>
+      <!-- END POST -->
+    </section>
+  </main>
+
+  <footer class="foot">
+    <!-- The social list is filled in from js/social-links.js -->
+    <ul class="social" aria-label="Social media"><li>Social media: coming soon</li></ul>
+    <ul>
+      <li><a href="./#playtest">Join the playtest list</a></li>
+      <li><a href="mailto:lineandcolumn@gmail.com">lineandcolumn@gmail.com</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>© 2026 David Nathaniel Biser. All rights reserved.</p>
+  </footer>
+<script src="js/social-links.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

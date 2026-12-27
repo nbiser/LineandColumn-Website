@@ -1,0 +1,11 @@
+/* SOCIAL MEDIA ADDRESSES: the only place they are kept.
+   Put the full address between the quotes, for example 'https://www.youtube.com/@yourname'.
+   Leave it empty and the site shows "coming soon" instead of a link. */
+var SOCIAL_LINKS = {
+  'YouTube': '',
+  'X': '',
+  'Reddit': '',
+  'Discord': '',
+  'Instagram': '',
+  'Steam': ''
+};
