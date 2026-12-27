@@ -140,11 +140,11 @@ time { color: var(--accent); font-size: 15px; }
 
 /* footer */
 .foot { padding: 28px var(--edge); background: #181c1af5; border-top: 1px solid var(--rule); font-size: 15px; color: var(--muted); }
-.foot ul { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 16px; padding: 0; list-style: none; }
+.foot ul { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 0 0 16px; padding: 0; list-style: none; }
 .foot p { font-size: 15px; }
 .foot li a { display: inline-block; padding: 4px 0; }
 .social small { font-size: 14px; }
-.panel .social { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
+.panel .social { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 26px; margin: 0; padding: 0; list-style: none; color: var(--muted); }
 
 /* the battle videos behind the page */
 .battle { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
