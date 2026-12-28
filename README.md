@@ -44,7 +44,7 @@ Empty ones show "coming soon".
 ## Fill in the placeholders
 
 Search the pages for `PLACEHOLDER`. Each one marks something not decided or not supplied yet.
-The place for a mailing list form is marked `SIGN-UP FORM GOES HERE` in `index.html`.
+The playtest sign-up form is on Tally. Its link is in `index.html` and `qa.html`, and `privacy.html` describes it.
 
 ## Visitor numbers
 
