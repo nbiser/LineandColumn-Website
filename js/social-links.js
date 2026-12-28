@@ -3,8 +3,8 @@
    Leave it empty and the site shows "coming soon" instead of a link. */
 var SOCIAL_LINKS = {
   'YouTube': 'https://www.youtube.com/@LineandColumnGame',
-  'X': '',
-  'Reddit': '',
+  'Facebook': 'https://www.facebook.com/LineandColumn/',
+  'Reddit': 'https://www.reddit.com/user/LineandColumn/',
   'Discord': '',
   'Instagram': '',
   'Steam': ''
