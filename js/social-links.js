@@ -4,7 +4,7 @@
 var SOCIAL_LINKS = {
   'YouTube': 'https://www.youtube.com/@LineandColumnGame',
   'Facebook': 'https://www.facebook.com/LineandColumn/',
-  'Reddit': 'https://www.reddit.com/user/LineandColumn/',
+  'Reddit': 'https://www.reddit.com/r/LineandColumn/',
   'Discord': '',
   'Instagram': '',
   'Steam': ''
