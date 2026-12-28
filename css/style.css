@@ -97,6 +97,12 @@ main > :last-child { margin-bottom: 0; }
 .split h2 { margin-bottom: 14px; }
 .split img { width: 100%; border: 1px solid var(--rule); border-radius: 4px; }
 figure { margin: 0; }
+
+/* the trailer picture, with a play button drawn over it */
+.play { position: relative; display: block; }
+.play::before { content: ''; position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; background: var(--accent); box-shadow: 0 2px 16px #000a; }
+.play::after { content: ''; position: absolute; inset: 0; margin: auto; width: 24px; height: 30px; transform: translateX(4px); background: #181c1a; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.play:hover::before { background: #f4e09a; }
 figcaption { margin-top: 8px; font-size: 15px; color: var(--muted); }
 
 /* rows: a name on the left, the words on the right */
