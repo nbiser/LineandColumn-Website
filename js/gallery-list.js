@@ -140,6 +140,12 @@ var GALLERY = [
     caption: 'Central Europe on the campaign map.'
   },
   {
+    file: 'gallery/crows-on-the-ridge.jpg',
+    small: 'gallery/small/crows-on-the-ridge.jpg',
+    alt: 'Crows circle over a ridge on the left, while British Foot Guards fire a volley into a wood and French infantry attack a British square with the bayonet below.',
+    caption: 'Crows wheel over the ridge while the fight goes on around it.'
+  },
+  {
     file: 'video/field-wide.jpg',
     alt: 'Top-down view of a battle over green fields. British and Dutch infantry hold a château and a farmhouse in square while French lines fire on them from below.',
     caption: 'The château and the farmhouse, both held in square, with French lines closing in.'
