@@ -46,6 +46,11 @@ Empty ones show "coming soon".
 Search the pages for `PLACEHOLDER`. Each one marks something not decided or not supplied yet.
 The playtest sign-up form is on Tally. Its link is in `index.html` and `qa.html`, and `privacy.html` describes it.
 
+## Change the price or the sale link
+
+The price is in `index.html` (the top of the page and the VideoGame data), `press.html` and `qa.html`.
+The itch.io link is in those three, in `battles.html`, `campaign.html` and `naval.html`, and in the 2 January 2027 post in `devlog.html`.
+
 ## Visitor numbers
 
 The site counts visits with Cloudflare Web Analytics, which sets no cookies. See the numbers in the Cloudflare dashboard under

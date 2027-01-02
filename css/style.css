@@ -84,6 +84,8 @@ main > :last-child { margin-bottom: 0; }
 .btn.secondary { background: transparent; color: var(--ink); border-color: #7b857d; }
 .btn.secondary:hover { border-color: var(--accent); color: var(--accent); }
 
+.small-print { margin-top: 18px; font-size: 15px; }
+
 /* pictures beside words */
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 22px; }
 .trio img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--rule); border-radius: 4px; }
